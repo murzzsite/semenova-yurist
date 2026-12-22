@@ -207,3 +207,5 @@ details p{padding-bottom:12px;color:var(--muted)}
   .sheet .hl{animation:none;background-size:100% 78%}
   *{transition:none!important}
 }
+
+.bankruptcy-warning{border:1px solid var(--rule);border-left:4px solid var(--pen);background:var(--sheet);padding:12px 14px;font-size:16px;line-height:1.55;color:var(--ink)}
