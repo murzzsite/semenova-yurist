@@ -1,0 +1,39 @@
+{
+  "siteName": "Полина Семенова",
+  "siteUrl": "https://murzzsite.github.io/semenova-yurist",
+  "lang": "ru",
+  "repo": "murzzsite/semenova-yurist",
+  "ref": "",
+  "workerUrl": "https://lead-relay.leestygpt.workers.dev",
+  "blogTitle": "Блог",
+  "blogDescription": "Полезные статьи от Полина Семенова",
+  "homeTitle": "Полезные статьи",
+  "author": {
+    "name": "Полина Семенова",
+    "jobTitle": "Юрист",
+    "type": "Person"
+  },
+  "ctaTitle": "Остались вопросы?",
+  "ctaText": "Оставьте заявку — разберём вашу ситуацию и подскажем следующий шаг.",
+  "ctaButton": "Оставить заявку",
+  "ctaUrl": "/#contact",
+  "disclaimer": "Материал носит общий информационный характер. Конкретную ситуацию нужно обсуждать с юристом с учетом документов и обстоятельств.",
+  "telegramNotify": false,
+  "cadenceDays": 7,
+  "homeLatest": 3,
+  "staticPages": [
+    "/",
+    "/voprosy.html"
+  ],
+  "indexNowKey": "50c423e54dee78aeb59764fb2d40bc9d",
+  "previewSecret": "f76372ceef4dda1b",
+  "theme": {
+    "accent": "#2140c4",
+    "ink": "#142030",
+    "bg": "#f3f5f8",
+    "surface": "#ffffff",
+    "text": "#142030",
+    "soft": "#52606b",
+    "line": "#d9e1e8"
+  }
+}
