@@ -1,15 +1,7 @@
 {
   "site": "https://murzzsite.github.io/semenova-yurist",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "awaiting": [
-    {
-      "slug": "kak-podgotovitsya-k-konsultatsii-yurista",
-      "path": "articles/kak-podgotovitsya-k-konsultatsii-yurista.md",
-      "title": "Как подготовиться к первой консультации юриста",
-      "description": "Какие документы и даты собрать для предметного юридического разговора.",
-      "reading_time": "2 мин чтения",
-      "preview_url": "https://murzzsite.github.io/semenova-yurist/blog/preview/5c699958996e/kak-podgotovitsya-k-konsultatsii-yurista/"
-    },
     {
       "slug": "poryadok-v-dogovorah-kompanii",
       "path": "articles/poryadok-v-dogovorah-kompanii.md",
@@ -20,5 +12,12 @@
     }
   ],
   "scheduled": [],
-  "published": []
+  "published": [
+    {
+      "slug": "kak-podgotovitsya-k-konsultatsii-yurista",
+      "title": "Как подготовиться к первой консультации юриста",
+      "url": "https://murzzsite.github.io/semenova-yurist/blog/kak-podgotovitsya-k-konsultatsii-yurista/",
+      "date": "2026-12-28"
+    }
+  ]
 }
