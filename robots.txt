@@ -1,3 +1,5 @@
 User-agent: *
 Allow: /
-Sitemap: https://murzzsite.github.io/semenova-yurist/sitemap.xml
+Disallow: /blog/preview/
+Disallow: /paket/
+Sitemap: https://arbitrationsemenova.ru/sitemap.xml

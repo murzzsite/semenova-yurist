@@ -1,12 +1,12 @@
 {
   "siteName": "Полина Семенова",
-  "siteUrl": "https://murzzsite.github.io/semenova-yurist",
+  "siteUrl": "https://arbitrationsemenova.ru",
   "lang": "ru",
   "repo": "murzzsite/semenova-yurist",
   "ref": "",
   "workerUrl": "https://lead-relay.leestygpt.workers.dev",
   "blogTitle": "Блог",
-  "blogDescription": "Полезные статьи от Полина Семенова",
+  "blogDescription": "Статьи Полины Семеновой о юридической практике",
   "homeTitle": "Полезные статьи",
   "author": {
     "name": "Полина Семенова",
