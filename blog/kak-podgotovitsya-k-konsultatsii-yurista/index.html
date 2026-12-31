@@ -82,7 +82,34 @@
   <p>Информация на сайте не является обещанием результата и не заменяет консультацию. Исход дела зависит от его обстоятельств и решения суда.</p>
   <p><a href="/privacy.html">Политика конфиденциальности</a></p>
 </footer>
-<script src="/script.js" defer></script>
+<script data-blog-nav>
+(() => {
+  const button = document.getElementById('burger');
+  const nav = document.getElementById('nav');
+  if (!button || !nav) return;
+  button.setAttribute('aria-controls', nav.id);
+  if (!button.hasAttribute('aria-label') && !button.textContent.trim()) button.setAttribute('aria-label', 'Меню');
+  function show(open) {
+    nav.classList.toggle('open', open);
+    button.setAttribute('aria-expanded', String(open));
+  }
+  const opened = () => button.getAttribute('aria-expanded') === 'true';
+  button.addEventListener('click', () => show(!opened()));
+  document.addEventListener('click', e => {
+    if (!opened() || button.contains(e.target)) return;
+    if (!nav.contains(e.target) || e.target.closest('a')) show(false);
+  });
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && opened()) {
+      show(false);
+      button.focus();
+    }
+  });
+  window.addEventListener('pageshow', () => show(false));
+  window.addEventListener('resize', () => { if (opened() && !button.offsetWidth) show(false); });
+  show(false);
+})();
+</script>
 <!-- Yandex.Metrika counter --><script src="/analytics-consent.js" defer data-hit></script><!-- /Yandex.Metrika counter -->
 
 </body>
